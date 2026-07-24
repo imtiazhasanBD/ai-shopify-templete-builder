@@ -69,3 +69,113 @@
 [2026-07-24T15:24:07.979Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
 [2026-07-24T15:24:07.985Z] INFO  [SidebarWebviewProvider] pushCommits: 0 item(s), mode=empty
 [2026-07-24T15:24:08.211Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"a18c68b5","author":"imtiazhasanbd"}
+[2026-07-24T15:34:09.833Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook started (source: message) ===
+[2026-07-24T15:34:09.861Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook finished ===
+[2026-07-24T15:34:10.527Z] INFO  [PostCommitHook] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Detected operation: commit
+[2026-07-24T15:34:10.544Z] INFO  [PostCommitHook] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Enqueued: type=commit hash=709d4b43
+[2026-07-24T15:34:10.544Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Launching background worker
+[2026-07-24T15:34:10.549Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Background worker spawned (PID: 26013)
+[2026-07-24T15:34:10.950Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] === Queue worker started === node=22.23.1 kind=vscode-plugin source=vscode pkgVer=0.99.8 cliVer=0.99.8 dist=/home/imtiazbd/.vscode/extensions/jolli.jollimemory-vscode-0.99.8/dist
+[2026-07-24T15:34:10.964Z] INFO  [StorageFactory] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T15:34:11.023Z] INFO  [StorageFactory] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T15:34:11.061Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Processing queue entry: type=commit hash=709d4b43
+[2026-07-24T15:34:11.116Z] INFO  [GitOps] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Commit 709d4b43: Add initial configuration files for Jolli Memory integration
+[2026-07-24T15:34:11.116Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Commit: 709d4b43 - Add initial configuration files for Jolli Memory integration (43ms)
+[2026-07-24T15:34:11.489Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Discovered 1 Copilot Chat session(s)
+[2026-07-24T15:34:11.507Z] INFO  [SessionTracker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Config saved to /home/imtiazbd/.jolli/jollimemory
+[2026-07-24T15:34:11.593Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Git diff: 4 files changed, +115 -0 (34ms)
+[2026-07-24T15:34:11.633Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Prompt blocks: plans=0 notes=0 references=0 (AI soft-excluded 0)
+[2026-07-24T15:34:11.634Z] INFO  [Summarizer] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Generating summary for commit 709d4b43
+[2026-07-24T15:34:11.634Z] INFO  [Summarizer] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Context: transcript=0, files=4, lines=115+0
+[2026-07-24T15:34:11.634Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] LLM call: action=summarize source=jolli-proxy
+[2026-07-24T15:34:11.635Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM call: action=summarize url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T15:34:22.870Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM response: action=summarize latency=11230ms
+[2026-07-24T15:34:22.871Z] INFO  [Summarizer] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] No ===TOPIC=== sections in LLM response -- returning empty topics
+[2026-07-24T15:34:22.871Z] INFO  [Summarizer] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Summary parsed: 0 topic(s), response length: 13 chars
+[2026-07-24T15:34:22.872Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] API summary generated (11.2s)
+[2026-07-24T15:34:22.875Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Plan registry scan: found 0 uncommitted slug(s) on main: []
+[2026-07-24T15:34:22.875Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Plan association: detected 0 slug(s) from transcripts: []
+[2026-07-24T15:34:22.876Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Note registry scan: found 0 uncommitted note(s) on main: []
+[2026-07-24T15:34:22.876Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Note association: detected 0 note(s): []
+[2026-07-24T15:34:22.878Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Reference association: detected 0 ref(s) for branch main
+[2026-07-24T15:34:22.878Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Summary built for 709d4b43: recap=no, topics=0, plans=absent, notes=absent, references=absent
+[2026-07-24T15:34:22.906Z] WARN  [SummaryStore] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] loadIndex: index.json unreadable from Hp (fresh repo or backend read failed)
+[2026-07-24T15:34:22.942Z] INFO  [GitOps] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Creating orphan branch 'jollimemory/summaries/v3' using plumbing commands
+[2026-07-24T15:34:22.989Z] INFO  [GitOps] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Orphan branch 'jollimemory/summaries/v3' created successfully
+[2026-07-24T15:34:23.810Z] INFO  [GitOps] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-07-24T15:34:23.821Z] INFO  [MetadataManager] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Branch mapping created: main → main
+[2026-07-24T15:34:24.104Z] INFO  [MetadataManager] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Manifest updated: main/add-initial-configuration-files-for-jolli-memory-i-709d4b43.md (commit)
+[2026-07-24T15:34:24.104Z] INFO  [FolderStorage] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Markdown generated: main/add-initial-configuration-files-for-jolli-memory-i-709d4b43.md
+[2026-07-24T15:34:24.105Z] INFO  [FolderStorage] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Wrote 3 files, deleted 0 (Add summary for 709d4b43: Add initial configuration files for Jolli Memory i)
+[2026-07-24T15:34:24.105Z] INFO  [SummaryStore] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Summary stored successfully for commit 709d4b43
+[2026-07-24T15:34:24.118Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Summary stored successfully for commit 709d4b43 (1.2s, 0 plans, 0 notes, 0 references)
+[2026-07-24T15:34:24.118Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] === Pipeline completed in 13.0s ===
+[2026-07-24T15:34:24.118Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] === Summary content (0 topics) ===
+[2026-07-24T15:34:24.153Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Processed 1 queue entries
+[2026-07-24T15:34:24.164Z] INFO  [SessionTracker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Enqueued queue operation: type=ingest tag=ingest file=1784907264162-00000001-fe65207a-ingest.json
+[2026-07-24T15:34:24.169Z] INFO  [PushExecutor] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Post-queue push trigger: scheduling drain for 1 newly generated summar(ies)
+[2026-07-24T15:34:24.183Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] === Queue worker finished ===
+[2026-07-24T15:34:24.202Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Processing queue entry: type=ingest triggeredBy=post-commit
+[2026-07-24T15:34:24.271Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] LLM call: action=route source=jolli-proxy
+[2026-07-24T15:34:24.272Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM call: action=route url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T15:34:24.476Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-07-24T15:34:24.477Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-07-24T15:34:24.477Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-07-24T15:34:24.593Z] INFO  [SidebarWebviewProvider] pushMemories: 1 item(s)
+[2026-07-24T15:34:24.695Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"a18c68b5","author":"imtiazhasanbd"}
+[2026-07-24T15:34:24.790Z] INFO  [SidebarWebviewProvider] pushCommits: 1 item(s), mode=merged
+[2026-07-24T15:34:25.229Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"a18c68b5","author":"imtiazhasanbd"}
+[2026-07-24T15:34:26.770Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM response: action=route latency=2498ms
+[2026-07-24T15:34:26.776Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] LLM call: action=reconcile source=jolli-proxy
+[2026-07-24T15:34:26.777Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM call: action=reconcile url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T15:34:31.486Z] INFO  [PrePushHook] [trace=3110700cec93e073c7b088e635d7446a] pre-push hook: remote=origin budget=3000ms
+[2026-07-24T15:34:31.520Z] INFO  [PushPendingStore] [trace=3110700cec93e073c7b088e635d7446a] Enqueued 2 new push-pending entries (branch=main)
+[2026-07-24T15:34:31.523Z] INFO  [PrePushHook] [trace=3110700cec93e073c7b088e635d7446a] pre-push: recorded 2 commit(s) across 1 pushed ref(s)
+[2026-07-24T15:34:31.524Z] INFO  [PrePushHook] [trace=3110700cec93e073c7b088e635d7446a] pre-push: starting inline sync — 2951ms of budget remaining
+[2026-07-24T15:34:31.528Z] INFO  [PushExecutor] [trace=3110700cec93e073c7b088e635d7446a] processPrePushInline: 2 commit(s) in this push, 2 pending entr(ies) on disk
+[2026-07-24T15:34:31.539Z] INFO  [PushExecutor] [trace=3110700cec93e073c7b088e635d7446a] processPrePushInline: claimed 2/2 candidate(s)
+[2026-07-24T15:34:31.540Z] INFO  [StorageFactory] [trace=3110700cec93e073c7b088e635d7446a] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T15:34:31.556Z] INFO  [StorageFactory] [trace=3110700cec93e073c7b088e635d7446a] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T15:34:31.627Z] INFO  [PushExecutor] [trace=3110700cec93e073c7b088e635d7446a] processPrePushInline: triage — withMemory=1 generating=1 mergedChildren=0
+[2026-07-24T15:34:31.819Z] INFO  [PushExecutor] [trace=3110700cec93e073c7b088e635d7446a] processPrePushInline: pushing 1 commit(s) in one batch request
+[2026-07-24T15:34:32.200Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM response: action=reconcile latency=5420ms
+[2026-07-24T15:34:32.699Z] INFO  [GitOps] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T15:34:32.705Z] INFO  [FolderStorage] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Wrote 1 files, deleted 0 (Update topic page jolli-memory-integration)
+[2026-07-24T15:34:32.945Z] INFO  [GitOps] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T15:34:32.946Z] INFO  [FolderStorage] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Wrote 1 files, deleted 0 (Update topic KB index (1 topics))
+[2026-07-24T15:34:33.237Z] INFO  [GitOps] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T15:34:33.238Z] INFO  [FolderStorage] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Wrote 1 files, deleted 0 (Update topic KB processed-source set)
+[2026-07-24T15:34:33.245Z] INFO  [QueueWorker] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Ingest drained: 1 batches, 1 sources (post-commit)
+[2026-07-24T15:34:33.280Z] INFO  [MetadataManager] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Manifest updated: _wiki/topic--jolli-memory-integration.md (wiki)
+[2026-07-24T15:34:33.282Z] INFO  [MetadataManager] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Manifest updated: _wiki/_index.md (wiki)
+[2026-07-24T15:34:33.282Z] INFO  [FolderStorage] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Topic-KB wiki regenerated: 1 topics under /home/imtiazbd/Documents/jolli/ai-shopify-templete-builder-2/_wiki
+[2026-07-24T15:34:33.293Z] INFO  [GraphBuilder] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Building knowledge graph for /home/imtiazbd/Documents/jolli/ai-shopify-templete-builder-2: 1 topic(s) (full)
+[2026-07-24T15:34:33.294Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] LLM call: action=graph-categories source=jolli-proxy
+[2026-07-24T15:34:33.294Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM call: action=graph-categories url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T15:34:33.770Z] INFO  [GitOps] [trace=3110700cec93e073c7b088e635d7446a] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-07-24T15:34:33.777Z] INFO  [MetadataManager] [trace=3110700cec93e073c7b088e635d7446a] Manifest updated: main/add-initial-configuration-files-for-jolli-memory-i-709d4b43.md (commit)
+[2026-07-24T15:34:33.777Z] INFO  [FolderStorage] [trace=3110700cec93e073c7b088e635d7446a] Markdown generated: main/add-initial-configuration-files-for-jolli-memory-i-709d4b43.md
+[2026-07-24T15:34:33.778Z] INFO  [FolderStorage] [trace=3110700cec93e073c7b088e635d7446a] Wrote 3 files, deleted 0 (Overwrite summary for 709d4b43: Add initial configuration files for Jolli Memory i)
+[2026-07-24T15:34:33.778Z] INFO  [SummaryStore] [trace=3110700cec93e073c7b088e635d7446a] Summary stored successfully for commit 709d4b43
+[2026-07-24T15:34:33.800Z] INFO  [PushExecutor] [trace=3110700cec93e073c7b088e635d7446a] processPrePushInline: pushed=1 failed=0
+[2026-07-24T15:34:33.800Z] INFO  [PrePushHook] [trace=3110700cec93e073c7b088e635d7446a] pre-push: inline sync done — pushed=1 failed=0 noMemory=1 notAttempted=0 children=0
+[2026-07-24T15:34:40.802Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM response: action=graph-categories latency=7505ms
+[2026-07-24T15:34:40.804Z] INFO  [GraphDistiller] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] graph phase 1/3 categories: 7 categories over 1 topic(s) (7511ms)
+[2026-07-24T15:34:40.806Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] LLM call: action=graph-units source=jolli-proxy
+[2026-07-24T15:34:40.806Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM call: action=graph-units url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T15:34:43.898Z] INFO  [LlmClient] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Proxy LLM response: action=graph-units latency=3089ms
+[2026-07-24T15:34:43.899Z] INFO  [GraphDistiller] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] graph phase 2/3 units: 1 unit(s) from 1 topic(s) (3094ms)
+[2026-07-24T15:34:43.899Z] INFO  [GraphDistiller] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] graph phase 3/3 edges: 0 edge(s) over 1 unit(s) (0ms)
+[2026-07-24T15:34:43.907Z] INFO  [GraphBuilder] [trace=e8c2c9c2f92adaadb6ed523b5bbf0660] Knowledge graph built (full): 1 categories, 1 topics, 1 units, 0 edges in 10615ms -> /home/imtiazbd/Documents/jolli/ai-shopify-templete-builder-2/.jolli/graph/graph.json
+[2026-07-24T15:50:57.612Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-07-24T15:54:35.604Z] INFO  [UpdateCheck] [trace=712f4de1084f15c6074ef429cc834b8d] Spawned detached update-check refresh (PID: 27734)
+[2026-07-24T15:54:35.609Z] INFO  [StorageFactory] [trace=712f4de1084f15c6074ef429cc834b8d] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T15:54:35.625Z] INFO  [StorageFactory] [trace=712f4de1084f15c6074ef429cc834b8d] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T15:54:37.084Z] INFO  [McpServer] [trace=712f4de1084f15c6074ef429cc834b8d] MCP server connected over stdio (cwd=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder)
+[2026-07-24T15:54:56.633Z] INFO  [StorageFactory] [trace=afea222a7cb01d8a165a670e28bd7b05] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T15:54:56.647Z] INFO  [StorageFactory] [trace=afea222a7cb01d8a165a670e28bd7b05] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T15:55:01.686Z] INFO  [McpServer] [trace=afea222a7cb01d8a165a670e28bd7b05] MCP server connected over stdio (cwd=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder)
+[2026-07-24T15:56:25.161Z] INFO  [StorageFactory] [trace=3d3fcd0a271e58043a00aed85e34aa8b] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T15:56:25.181Z] INFO  [StorageFactory] [trace=3d3fcd0a271e58043a00aed85e34aa8b] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T15:56:26.714Z] INFO  [McpServer] [trace=3d3fcd0a271e58043a00aed85e34aa8b] MCP server connected over stdio (cwd=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder)
+[2026-07-24T16:35:11.193Z] INFO  [deactivate] Jolli Memory extension deactivating
