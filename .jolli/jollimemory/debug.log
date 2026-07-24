@@ -1,0 +1,71 @@
+[2026-07-24T15:16:24.258Z] INFO  [DispatchScripts] Wrote resolve-dist-path, run-hook, and run-cli scripts to /home/imtiazbd/.jolli/jollimemory
+[2026-07-24T15:16:24.331Z] INFO  [SchemaV5Migration] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-07-24T15:16:24.331Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-07-24T15:16:24.532Z] INFO  [DistPathWriter] Wrote dist-paths/vscode (version=0.99.8, distDir=/home/imtiazbd/.vscode/extensions/jolli.jollimemory-vscode-0.99.8/dist)
+[2026-07-24T15:16:24.558Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"a18c68b5","author":"imtiazhasanbd"}
+[2026-07-24T15:16:24.627Z] INFO  [SessionTracker] Config saved to /home/imtiazbd/.jolli/jollimemory
+[2026-07-24T15:16:24.693Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.claude/skills/jolli-recall/SKILL.md
+[2026-07-24T15:16:24.698Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.claude/skills/jolli-search/SKILL.md
+[2026-07-24T15:16:24.718Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.claude/skills/jolli-pr/SKILL.md
+[2026-07-24T15:16:24.733Z] INFO  [SkillInstaller] Wrote SKILL.md (revision -1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.claude/skills/jolli-local-run/SKILL.md
+[2026-07-24T15:16:24.736Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.claude/skills/jolli/SKILL.md
+[2026-07-24T15:16:24.755Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.agents/skills/jolli-recall/SKILL.md
+[2026-07-24T15:16:24.760Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.agents/skills/jolli-search/SKILL.md
+[2026-07-24T15:16:24.775Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.agents/skills/jolli-pr/SKILL.md
+[2026-07-24T15:16:24.777Z] INFO  [SkillInstaller] Wrote SKILL.md (revision -1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.agents/skills/jolli-local-run/SKILL.md
+[2026-07-24T15:16:24.783Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.agents/skills/jolli/SKILL.md
+[2026-07-24T15:16:24.811Z] INFO  [GitExclude] Updated /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.git/info/exclude with 11 Jolli skill exclude paths
+[2026-07-24T15:16:24.816Z] INFO  [McpRegistration] Registered MCP server in /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.mcp.json
+[2026-07-24T15:16:24.831Z] INFO  [JsonMcpWriter] Registered MCP server in /home/imtiazbd/.gemini/settings.json
+[2026-07-24T15:16:24.840Z] INFO  [CodexTomlWriter] Registered Codex MCP server in /home/imtiazbd/.codex/config.toml
+[2026-07-24T15:16:24.843Z] INFO  [JsonMcpWriter] Registered MCP server in /home/imtiazbd/.config/Code/User/mcp.json
+[2026-07-24T15:16:24.852Z] INFO  [GitHookInstaller] Git post-commit hook installed
+[2026-07-24T15:16:24.857Z] INFO  [GitHookInstaller] Git post-rewrite hook installed
+[2026-07-24T15:16:24.860Z] INFO  [GitHookInstaller] Git prepare-commit-msg hook installed
+[2026-07-24T15:16:24.866Z] INFO  [GitHookInstaller] Git post-merge hook installed
+[2026-07-24T15:16:24.868Z] INFO  [GitHookInstaller] Git pre-push hook installed
+[2026-07-24T15:16:24.870Z] INFO  [SessionTracker] Config saved to /home/imtiazbd/.jolli/jollimemory
+[2026-07-24T15:16:24.870Z] INFO  [Installer] Codex CLI detected — enabled Codex session discovery
+[2026-07-24T15:16:24.883Z] INFO  [GeminiHookInstaller] Gemini AfterAgent hook installed
+[2026-07-24T15:16:24.888Z] INFO  [SessionTracker] Config saved to /home/imtiazbd/.jolli/jollimemory
+[2026-07-24T15:16:24.888Z] INFO  [Installer] Gemini CLI detected — enabled Gemini session tracking
+[2026-07-24T15:16:24.899Z] INFO  [SessionTracker] Config saved to /home/imtiazbd/.jolli/jollimemory
+[2026-07-24T15:16:24.900Z] INFO  [Installer] GitHub Copilot detected (CLI=false, Chat=true) — enabled session discovery
+[2026-07-24T15:16:24.901Z] INFO  [Installer] Skipping v5 migration on vscode-extension source — Extension.ts owns it with UI
+[2026-07-24T15:16:24.901Z] INFO  [Installer] Installation complete
+[2026-07-24T15:16:24.902Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T15:16:25.074Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T15:16:25.079Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-07-24T15:16:25.079Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-07-24T15:16:25.079Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-07-24T15:16:25.756Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=false, worktreeHooks=false, sessions=1, summaries=0, codex=true/undefined, gemini=true/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=true
+[2026-07-24T15:16:25.775Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-07-24T15:16:25.775Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T15:16:26.048Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true
+[2026-07-24T15:16:26.054Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T15:16:26.271Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true
+[2026-07-24T15:16:26.338Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true
+[2026-07-24T15:16:26.341Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T15:16:26.402Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T15:16:26.425Z] WARN  [SummaryStore] loadIndex: index.json unreadable from jb (fresh repo or backend read failed)
+[2026-07-24T15:16:26.498Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-07-24T15:16:26.507Z] INFO  [SidebarWebviewProvider] pushCommits: 0 item(s), mode=empty
+[2026-07-24T15:16:26.608Z] WARN  [ReadStorageResolver] createReadStorage: folder lacks index.json — falling back to orphan branch (migration incomplete, or folder wiped)
+[2026-07-24T15:16:26.659Z] WARN  [SummaryStore] loadIndex: index.json unreadable from $r (fresh repo or backend read failed)
+[2026-07-24T15:16:26.704Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-07-24T15:16:26.789Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"a18c68b5","author":"imtiazhasanbd"}
+[2026-07-24T15:16:26.935Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true
+[2026-07-24T15:16:26.941Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T15:16:27.234Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true
+[2026-07-24T15:16:55.587Z] INFO  [cmd] signIn invoked
+[2026-07-24T15:16:55.599Z] INFO  [AuthService] Opening browser for sign-in
+[2026-07-24T15:23:02.774Z] INFO  [cmd] signIn invoked
+[2026-07-24T15:23:02.779Z] INFO  [AuthService] Opening browser for sign-in
+[2026-07-24T15:23:40.034Z] INFO  [uriHandler] Received callback vscode://jolli.jollimemory-vscode/auth-callback (2 params)
+[2026-07-24T15:23:41.857Z] INFO  [SessionTracker] Config saved to /home/imtiazbd/.jolli/jollimemory
+[2026-07-24T15:23:41.878Z] INFO  [AuthService] Sign-in successful
+[2026-07-24T15:23:41.880Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T15:23:42.178Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=1, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true
+[2026-07-24T15:24:07.979Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-07-24T15:24:07.985Z] INFO  [SidebarWebviewProvider] pushCommits: 0 item(s), mode=empty
+[2026-07-24T15:24:08.211Z] INFO  [bridge] Merged mode activated {"branch":"main","creationPoint":"a18c68b5","author":"imtiazhasanbd"}
