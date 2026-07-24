@@ -179,3 +179,462 @@
 [2026-07-24T15:56:25.181Z] INFO  [StorageFactory] [trace=3d3fcd0a271e58043a00aed85e34aa8b] Storage mode: dual-write (primary=orphan, shadow=folder)
 [2026-07-24T15:56:26.714Z] INFO  [McpServer] [trace=3d3fcd0a271e58043a00aed85e34aa8b] MCP server connected over stdio (cwd=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder)
 [2026-07-24T16:35:11.193Z] INFO  [deactivate] Jolli Memory extension deactivating
+[2026-07-24T18:30:49.713Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook started (source: message) ===
+[2026-07-24T18:30:49.731Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook finished ===
+[2026-07-24T18:30:50.123Z] INFO  [PostCommitHook] [trace=8d3065d910b2007f10101326809c8274] Detected operation: commit
+[2026-07-24T18:30:50.133Z] INFO  [PostCommitHook] [trace=8d3065d910b2007f10101326809c8274] Enqueued: type=commit hash=cf367de8
+[2026-07-24T18:30:50.134Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Launching background worker
+[2026-07-24T18:30:50.137Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Background worker spawned (PID: 41192)
+[2026-07-24T18:30:50.460Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] === Queue worker started === node=22.23.1 kind=vscode-plugin source=vscode pkgVer=0.99.8 cliVer=0.99.8 dist=/home/imtiazbd/.vscode/extensions/jolli.jollimemory-vscode-0.99.8/dist
+[2026-07-24T18:30:50.469Z] INFO  [StorageFactory] [trace=8d3065d910b2007f10101326809c8274] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:30:50.488Z] INFO  [StorageFactory] [trace=8d3065d910b2007f10101326809c8274] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:30:50.499Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Processing queue entry: type=commit hash=cf367de8
+[2026-07-24T18:30:50.538Z] INFO  [GitOps] [trace=8d3065d910b2007f10101326809c8274] Commit cf367de8: feat: initialize UI component library and configure Jolli Me
+[2026-07-24T18:30:50.538Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Commit: cf367de8 - feat: initialize UI component library and configure Jolli Memory integration (28ms)
+[2026-07-24T18:30:50.594Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Discovered 1 Codex session(s)
+[2026-07-24T18:30:50.675Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Discovered 1 Copilot Chat session(s)
+[2026-07-24T18:30:50.689Z] INFO  [SessionTracker] [trace=8d3065d910b2007f10101326809c8274] Config saved to /home/imtiazbd/.jolli/jollimemory
+[2026-07-24T18:30:50.696Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Transcript source: session=019f94d6-3b7c-7eb2-9a70-6ba41d620a81, lines=0→9, entries=1
+[2026-07-24T18:30:50.786Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Git diff: 17 files changed, +1697 -90 (33ms)
+[2026-07-24T18:30:50.846Z] WARN  [GitOps] [trace=8d3065d910b2007f10101326809c8274] Diff exceeds 60000-char budget (89827 chars) — prepending --stat file list and truncating body
+[2026-07-24T18:30:50.867Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Prompt blocks: plans=0 notes=0 references=0 (AI soft-excluded 0)
+[2026-07-24T18:30:50.868Z] INFO  [Summarizer] [trace=8d3065d910b2007f10101326809c8274] Generating summary for commit cf367de8
+[2026-07-24T18:30:50.868Z] INFO  [Summarizer] [trace=8d3065d910b2007f10101326809c8274] Context: transcript=1, files=17, lines=1697+90
+[2026-07-24T18:30:50.868Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] LLM call: action=summarize source=jolli-proxy
+[2026-07-24T18:30:50.869Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM call: action=summarize url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:31:06.561Z] INFO  [PrePushHook] [trace=56cbd91f8f216fd9d9764f067dd0735a] pre-push hook: remote=origin budget=3000ms
+[2026-07-24T18:31:06.858Z] INFO  [PushPendingStore] [trace=56cbd91f8f216fd9d9764f067dd0735a] Enqueued 1 new push-pending entries (branch=1.Agent.md-and-design-system-setup)
+[2026-07-24T18:31:06.869Z] INFO  [PrePushHook] [trace=56cbd91f8f216fd9d9764f067dd0735a] pre-push: recorded 1 commit(s) across 1 pushed ref(s)
+[2026-07-24T18:31:06.869Z] INFO  [PrePushHook] [trace=56cbd91f8f216fd9d9764f067dd0735a] pre-push: starting inline sync — 2685ms of budget remaining
+[2026-07-24T18:31:06.873Z] INFO  [PushExecutor] [trace=56cbd91f8f216fd9d9764f067dd0735a] processPrePushInline: 1 commit(s) in this push, 2 pending entr(ies) on disk
+[2026-07-24T18:31:06.891Z] INFO  [PushExecutor] [trace=56cbd91f8f216fd9d9764f067dd0735a] processPrePushInline: claimed 1/1 candidate(s)
+[2026-07-24T18:31:06.899Z] INFO  [StorageFactory] [trace=56cbd91f8f216fd9d9764f067dd0735a] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:31:06.924Z] INFO  [StorageFactory] [trace=56cbd91f8f216fd9d9764f067dd0735a] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:31:06.973Z] INFO  [PushExecutor] [trace=56cbd91f8f216fd9d9764f067dd0735a] processPrePushInline: triage — withMemory=0 generating=1 mergedChildren=0
+[2026-07-24T18:31:06.973Z] INFO  [PrePushHook] [trace=56cbd91f8f216fd9d9764f067dd0735a] pre-push: inline sync done — pushed=0 failed=0 noMemory=1 notAttempted=0 children=0 (no candidates with memory)
+[2026-07-24T18:31:47.978Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM response: action=summarize latency=57105ms
+[2026-07-24T18:31:47.980Z] INFO  [Summarizer] [trace=8d3065d910b2007f10101326809c8274] Parsed 2 topic(s) from delimited text format
+[2026-07-24T18:31:47.981Z] INFO  [Summarizer] [trace=8d3065d910b2007f10101326809c8274] Summary parsed: 2 topic(s), response length: 4414 chars
+[2026-07-24T18:31:47.981Z] INFO  [Summarizer] [trace=8d3065d910b2007f10101326809c8274]   Topic 1: Build initial design system component library from UI reference image
+[2026-07-24T18:31:47.981Z] INFO  [Summarizer] [trace=8d3065d910b2007f10101326809c8274]   Topic 2: Configure Jolli Memory tracking and formalize AI agent project rules
+[2026-07-24T18:31:47.981Z] INFO  [Summarizer] [trace=8d3065d910b2007f10101326809c8274] Recap (848 chars): The application gained its first real design system, replacing the default starter page with a themed foundation built f
+[2026-07-24T18:31:47.981Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] API summary generated (57.1s)
+[2026-07-24T18:31:47.983Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Plan registry scan: found 0 uncommitted slug(s) on 1.Agent.md-and-design-system-setup: []
+[2026-07-24T18:31:47.984Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Plan association: detected 0 slug(s) from transcripts: []
+[2026-07-24T18:31:47.984Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Note registry scan: found 0 uncommitted note(s) on 1.Agent.md-and-design-system-setup: []
+[2026-07-24T18:31:47.984Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Note association: detected 0 note(s): []
+[2026-07-24T18:31:47.985Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Reference association: detected 0 ref(s) for branch 1.Agent.md-and-design-system-setup
+[2026-07-24T18:31:47.986Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Summary built for cf367de8: recap=yes, topics=2, plans=absent, notes=absent, references=absent
+[2026-07-24T18:31:48.749Z] INFO  [GitOps] [trace=8d3065d910b2007f10101326809c8274] Updated branch 'jollimemory/summaries/v3': 4 written, 0 deleted (via fast-import)
+[2026-07-24T18:31:48.753Z] INFO  [MetadataManager] [trace=8d3065d910b2007f10101326809c8274] Branch mapping created: 1.Agent.md-and-design-system-setup → 1.Agent.md-and-design-system-setup
+[2026-07-24T18:31:48.819Z] INFO  [MetadataManager] [trace=8d3065d910b2007f10101326809c8274] Manifest updated: 1.Agent.md-and-design-system-setup/feat-initialize-ui-component-library-and-configure-cf367de8.md (commit)
+[2026-07-24T18:31:48.819Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Markdown generated: 1.Agent.md-and-design-system-setup/feat-initialize-ui-component-library-and-configure-cf367de8.md
+[2026-07-24T18:31:48.822Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Wrote 4 files, deleted 0 (Add summary for cf367de8: feat: initialize UI component library and configur)
+[2026-07-24T18:31:48.822Z] INFO  [SummaryStore] [trace=8d3065d910b2007f10101326809c8274] Summary stored successfully for commit cf367de8
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Summary stored successfully for commit cf367de8 (838ms, 0 plans, 0 notes, 0 references)
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] === Pipeline completed in 58.3s ===
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] === Summary content (2 topics) ===
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Topic: Build initial design system component library from UI reference image
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274]   Trigger:   The user shared a UI reference image and asked to implement the app's design system based on it, including colors, typography, and reusable UI pieces.
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274]   Response:  - Added design tokens (primary/neutral/semantic color palettes, border-radius scale, shadow scale, and the Inter font) as reusable theme variables in the global stylesheet, replacing the default starter theme in app/globals.css and app/layout.tsx.
+- Built a set of reusable interface primitives under components/ui/: Button (with primary/secondary/ghost/icon variants and explicit default/hover/pressed/disabled states), Input, Select, Tag, Card, and Alert.
+- Replaced the default Next.js starter homepage with a full design-system showcase page (app/page.tsx) rendering color swatches, a typography scale, button state matrices, spacing/radius/shadow scales, and live examples of each new component.
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274]   Decisions: - **Token-driven theming over ad hoc classes**: colors, radii, and shadows were defined as named theme variables (e.g. primary-500, neutral-900) rather than scattering raw hex values through components, so the palette from the reference image can be reused consistently and updated in one place later.
+- **Explicit state variants on the Button component**: rather than relying only on CSS pseudo-classes, a `stateVariant` prop was added so hover/pressed/disabled states can be demonstrated side-by-side on the design-system page, matching how the reference image displayed each button state as a distinct sample.
+- **Primitive-first component set**: the first pass covers the core building blocks seen in the reference (button, input, select, tag, card, alert) instead of building every possible variant, keeping the initial design system focused and easy to extend.
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Topic: Configure Jolli Memory tracking and formalize AI agent project rules
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274]   Trigger:   Alongside the design system work, the repository was set up to track development sessions with Jolli Memory and to record a detailed set of project rules for how AI-assisted work should be scoped and built.
+[2026-07-24T18:31:48.823Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274]   Response:  - Rewrote AGENTS.md from a generic Next.js notice into a full project charter covering product scope (AI Shopify theme builder), tech stack, workflow steps, architecture boundaries, AI generation pipeline, security rules, and testing expectations.
+- Added Jolli Memory state files (space-binding.json, cursors.json, commit-selection.json, push-pending.json, ingest-cooldown.json, ingest-runs.json) that bind this repository to a Jolli Memory space and track commit/ingest activity.
+- Appended new entries to .jolli/jollimemory/debug.log documenting the commit, summary generation, and knowledge-graph build triggered by this session.
+[2026-07-24T18:31:48.824Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274]   Decisions: A single detailed AGENTS.md contract was adopted to constrain future AI-driven development to an agreed product scope, tech stack, and workflow, rather than re-deriving these constraints in each session -- trading some upfront documentation effort for more predictable and consistent AI-assisted contributions going forward.
+[2026-07-24T18:31:48.839Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Processed 1 queue entries
+[2026-07-24T18:31:48.844Z] INFO  [SessionTracker] [trace=8d3065d910b2007f10101326809c8274] Enqueued queue operation: type=ingest tag=ingest file=1784917908843-00000001-8ffa02e7-ingest.json
+[2026-07-24T18:31:48.845Z] INFO  [PushExecutor] [trace=8d3065d910b2007f10101326809c8274] Post-queue push trigger: scheduling drain for 1 newly generated summar(ies)
+[2026-07-24T18:31:48.852Z] INFO  [PushExecutor] [trace=8d3065d910b2007f10101326809c8274] processPushPending(post-queue): 2 pending entr(ies) (filtered to 1 hash(es))
+[2026-07-24T18:31:48.860Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] === Queue worker finished ===
+[2026-07-24T18:31:48.874Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Processing queue entry: type=ingest triggeredBy=post-commit
+[2026-07-24T18:31:48.905Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] LLM call: action=route source=jolli-proxy
+[2026-07-24T18:31:48.906Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM call: action=route url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:31:51.010Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM response: action=route latency=2104ms
+[2026-07-24T18:31:51.022Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] LLM call: action=reconcile source=jolli-proxy
+[2026-07-24T18:31:51.022Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM call: action=reconcile url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:31:51.026Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] LLM call: action=reconcile source=jolli-proxy
+[2026-07-24T18:31:51.026Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM call: action=reconcile url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:31:52.445Z] INFO  [PushExecutor] [trace=8d3065d910b2007f10101326809c8274] processPushPending(post-queue): claimed 1/1 candidate(s)
+[2026-07-24T18:31:52.461Z] INFO  [PushExecutor] [trace=8d3065d910b2007f10101326809c8274] processPushPending(post-queue): triage — withMemory=1 noMemory=0 mergedChildren=0
+[2026-07-24T18:31:52.525Z] INFO  [PushExecutor] [trace=8d3065d910b2007f10101326809c8274] processPushPending(post-queue): pushing 1 commit(s)
+[2026-07-24T18:31:53.301Z] INFO  [GitOps] [trace=8d3065d910b2007f10101326809c8274] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-07-24T18:31:53.304Z] INFO  [MetadataManager] [trace=8d3065d910b2007f10101326809c8274] Manifest updated: 1.Agent.md-and-design-system-setup/feat-initialize-ui-component-library-and-configure-cf367de8.md (commit)
+[2026-07-24T18:31:53.304Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Markdown generated: 1.Agent.md-and-design-system-setup/feat-initialize-ui-component-library-and-configure-cf367de8.md
+[2026-07-24T18:31:53.305Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Wrote 3 files, deleted 0 (Overwrite summary for cf367de8: feat: initialize UI component library and configur)
+[2026-07-24T18:31:53.305Z] INFO  [SummaryStore] [trace=8d3065d910b2007f10101326809c8274] Summary stored successfully for commit cf367de8
+[2026-07-24T18:31:53.307Z] INFO  [PushExecutor] [trace=8d3065d910b2007f10101326809c8274] processPushPending(post-queue): write-back — writtenBack=1 childSkipped=0 cleanupPending=0 writeBackFailed=0
+[2026-07-24T18:31:53.322Z] INFO  [PushExecutor] [trace=8d3065d910b2007f10101326809c8274] processPushPending(post-queue): pushed=1 failed=0
+[2026-07-24T18:32:03.537Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM response: action=reconcile latency=12514ms
+[2026-07-24T18:32:03.539Z] WARN  [ReconciledPage] [trace=8d3065d910b2007f10101326809c8274] reconcile echoed slug ui-component-library-design-system, keeping authoritative ui-component-library-setup
+[2026-07-24T18:32:07.825Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM response: action=reconcile latency=16798ms
+[2026-07-24T18:32:08.378Z] INFO  [GitOps] [trace=8d3065d910b2007f10101326809c8274] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T18:32:08.379Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Wrote 1 files, deleted 0 (Update topic page jolli-memory-integration)
+[2026-07-24T18:32:08.585Z] INFO  [GitOps] [trace=8d3065d910b2007f10101326809c8274] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T18:32:08.596Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Wrote 1 files, deleted 0 (Update topic KB index (1 topics))
+[2026-07-24T18:32:08.882Z] INFO  [GitOps] [trace=8d3065d910b2007f10101326809c8274] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T18:32:08.884Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Wrote 1 files, deleted 0 (Update topic page ui-component-library-setup)
+[2026-07-24T18:32:09.097Z] INFO  [GitOps] [trace=8d3065d910b2007f10101326809c8274] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T18:32:09.097Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Wrote 1 files, deleted 0 (Update topic KB index (2 topics))
+[2026-07-24T18:32:09.321Z] INFO  [GitOps] [trace=8d3065d910b2007f10101326809c8274] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T18:32:09.323Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Wrote 1 files, deleted 0 (Update topic KB processed-source set)
+[2026-07-24T18:32:09.373Z] INFO  [QueueWorker] [trace=8d3065d910b2007f10101326809c8274] Ingest drained: 1 batches, 1 sources (post-commit)
+[2026-07-24T18:32:09.421Z] INFO  [MetadataManager] [trace=8d3065d910b2007f10101326809c8274] Manifest unregistered 2 entries of type=wiki
+[2026-07-24T18:32:09.427Z] INFO  [MetadataManager] [trace=8d3065d910b2007f10101326809c8274] Manifest updated: _wiki/topic--jolli-memory-integration.md (wiki)
+[2026-07-24T18:32:09.428Z] INFO  [MetadataManager] [trace=8d3065d910b2007f10101326809c8274] Manifest updated: _wiki/topic--ui-component-library-setup.md (wiki)
+[2026-07-24T18:32:09.429Z] INFO  [MetadataManager] [trace=8d3065d910b2007f10101326809c8274] Manifest updated: _wiki/_index.md (wiki)
+[2026-07-24T18:32:09.429Z] INFO  [FolderStorage] [trace=8d3065d910b2007f10101326809c8274] Topic-KB wiki regenerated: 2 topics under /home/imtiazbd/Documents/jolli/ai-shopify-templete-builder-2/_wiki
+[2026-07-24T18:32:09.444Z] INFO  [GraphBuilder] [trace=8d3065d910b2007f10101326809c8274] Building knowledge graph incrementally for /home/imtiazbd/Documents/jolli/ai-shopify-templete-builder-2: 1 dirty, 1 new, 0 deleted, 0 clean
+[2026-07-24T18:32:09.445Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] LLM call: action=graph-units source=jolli-proxy
+[2026-07-24T18:32:09.445Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM call: action=graph-units url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:32:09.450Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] LLM call: action=graph-units source=jolli-proxy
+[2026-07-24T18:32:09.450Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM call: action=graph-units url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:32:19.466Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM response: action=graph-units latency=10020ms
+[2026-07-24T18:32:20.723Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM response: action=graph-units latency=11272ms
+[2026-07-24T18:32:20.725Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] LLM call: action=graph-categories-delta source=jolli-proxy
+[2026-07-24T18:32:20.725Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM call: action=graph-categories-delta url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:32:24.358Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM response: action=graph-categories-delta latency=3631ms
+[2026-07-24T18:32:24.364Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] LLM call: action=graph-edges source=jolli-proxy
+[2026-07-24T18:32:24.365Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM call: action=graph-edges url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:32:44.468Z] INFO  [LlmClient] [trace=8d3065d910b2007f10101326809c8274] Proxy LLM response: action=graph-edges latency=20102ms
+[2026-07-24T18:32:44.489Z] INFO  [GraphBuilder] [trace=8d3065d910b2007f10101326809c8274] Knowledge graph built (incremental): 2 categories, 2 topics, 11 units, 10 edges in 35053ms -> /home/imtiazbd/Documents/jolli/ai-shopify-templete-builder-2/.jolli/graph/graph.json
+[2026-07-24T18:34:09.461Z] INFO  [activate] Activating JolliMemory extension {"workspaceRoot":"/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder","extensionPath":"/home/imtiazbd/.vscode/extensions/jolli.jollimemory-vscode-0.99.9"}
+[2026-07-24T18:34:09.612Z] INFO  [initialLoad] Loading all panels
+[2026-07-24T18:34:11.494Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-07-24T18:34:11.494Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-07-24T18:34:11.494Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-07-24T18:34:12.012Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:12.045Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:12.069Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T18:34:16.127Z] INFO  [Sync:VsCodeBootstrap] Memory Bank sync engine built (auto-sync off — manual only)
+[2026-07-24T18:34:18.170Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:18.208Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:18.668Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:18.696Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:19.352Z] INFO  [bridge] Own dist-paths/vscode missing, stale, or pointing elsewhere — re-enabling
+[2026-07-24T18:34:19.352Z] INFO  [bridge] enable() called
+[2026-07-24T18:34:19.544Z] INFO  [Installer] Installing Jolli Memory hooks
+[2026-07-24T18:34:20.520Z] INFO  [SchemaV5Migration] Found 2 summary files to inspect
+[2026-07-24T18:34:20.822Z] INFO  [SchemaV5Migration] Reading 2 summaries...
+[2026-07-24T18:34:20.926Z] INFO  [SchemaV5Migration] Read 2 summaries in 104 ms
+[2026-07-24T18:34:20.927Z] INFO  [SchemaV5Migration] Writing 2 summary file(s) via active storage...
+[2026-07-24T18:34:21.466Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 2 written, 0 deleted (via fast-import)
+[2026-07-24T18:34:21.476Z] INFO  [MetadataManager] Manifest updated: main/add-initial-configuration-files-for-jolli-memory-i-709d4b43.md (commit)
+[2026-07-24T18:34:21.476Z] INFO  [FolderStorage] Markdown generated: main/add-initial-configuration-files-for-jolli-memory-i-709d4b43.md
+[2026-07-24T18:34:21.479Z] INFO  [MetadataManager] Manifest updated: 1.Agent.md-and-design-system-setup/feat-initialize-ui-component-library-and-configure-cf367de8.md (commit)
+[2026-07-24T18:34:21.479Z] INFO  [FolderStorage] Markdown generated: 1.Agent.md-and-design-system-setup/feat-initialize-ui-component-library-and-configure-cf367de8.md
+[2026-07-24T18:34:21.479Z] INFO  [FolderStorage] Wrote 2 files, deleted 0 (Schema v5 migration: re-pushing 2 v5 summaries to heal storage shadow)
+[2026-07-24T18:34:21.654Z] INFO  [DispatchScripts] Wrote resolve-dist-path, run-hook, and run-cli scripts to /home/imtiazbd/.jolli/jollimemory
+[2026-07-24T18:34:21.761Z] INFO  [DistPathWriter] Wrote dist-paths/vscode (version=0.99.9, distDir=/home/imtiazbd/.vscode/extensions/jolli.jollimemory-vscode-0.99.9/dist)
+[2026-07-24T18:34:21.898Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T18:34:21.899Z] INFO  [FolderStorage] Wrote 1 files, deleted 0 (Schema v5 migration: re-pushing 2 v5 summaries to heal storage shadow)
+[2026-07-24T18:34:21.899Z] INFO  [SchemaV5Migration] Schema v5 migration complete: 0 migrated, 2 skipped, fresh=false, recovery=true (took 972 ms)
+[2026-07-24T18:34:21.899Z] INFO  [SchemaV5Migration] Pre-migration orphan-branch SHA was 807764c62d5f92d8ca0936d986cb74e5ace1bd4b (debug-only recovery anchor)
+[2026-07-24T18:34:21.950Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=false migrated=0 skipped=2
+[2026-07-24T18:34:22.146Z] INFO  [MigrationEngine] === Migration started ===
+[2026-07-24T18:34:22.612Z] INFO  [FolderStorage] Wrote 1 files, deleted 0 (Migration: copy index)
+[2026-07-24T18:34:22.614Z] INFO  [MigrationEngine] === Migration completed: 0 migrated, 2 skipped, 0 failed ===
+[2026-07-24T18:34:22.615Z] INFO  [MigrationEngine] === 0.99.2 head-regen (one-shot) started ===
+[2026-07-24T18:34:22.615Z] INFO  [MigrationEngine] Head regenerate: regenerated=2 skipped=0 failed=0
+[2026-07-24T18:34:22.616Z] INFO  [MigrationEngine] Stale-child sweep: deleted=0 failed=0
+[2026-07-24T18:34:22.616Z] INFO  [activate] KB auto-migration: completed (2/2)
+[2026-07-24T18:34:22.698Z] INFO  [SkillInstaller] Removed retired Jolli skill at /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.agents/skills/jolli-pr
+[2026-07-24T18:34:22.736Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 5) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.agents/skills/jolli-local-run/SKILL.md
+[2026-07-24T18:34:22.761Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 4) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.agents/skills/jolli-remote-run/SKILL.md
+[2026-07-24T18:34:22.795Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 5) to /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.agents/skills/jolli/SKILL.md
+[2026-07-24T18:34:22.933Z] INFO  [GitExclude] Updated /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.git/info/exclude with 7 Jolli skill exclude paths
+[2026-07-24T18:34:22.957Z] INFO  [McpRegistration] Registered MCP server in /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder/.mcp.json
+[2026-07-24T18:34:23.026Z] INFO  [JsonMcpWriter] Registered MCP server in /home/imtiazbd/.gemini/settings.json
+[2026-07-24T18:34:23.272Z] INFO  [PrePushWorker] [trace=6d5b37d0cef34aee1d31541cbb14d9f2] PrePushWorker(vscode-activation): spawned compensation drain starting
+[2026-07-24T18:34:23.278Z] INFO  [PushExecutor] [trace=6d5b37d0cef34aee1d31541cbb14d9f2] processPushPending(activation): 1 pending entr(ies)
+[2026-07-24T18:34:23.049Z] INFO  [CodexTomlWriter] Registered Codex MCP server in /home/imtiazbd/.codex/config.toml
+[2026-07-24T18:34:23.057Z] INFO  [JsonMcpWriter] Registered MCP server in /home/imtiazbd/.config/Code/User/mcp.json
+[2026-07-24T18:34:23.340Z] INFO  [Installer] Skipping v5 migration on vscode-extension source — Extension.ts owns it with UI
+[2026-07-24T18:34:23.340Z] INFO  [Installer] Installation complete
+[2026-07-24T18:34:23.348Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:23.385Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:23.385Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T18:34:25.218Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=3, summaries=2, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-07-24T18:34:25.297Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-07-24T18:34:25.297Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T18:34:26.485Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=3, summaries=2, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-07-24T18:34:26.562Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T18:34:26.926Z] INFO  [PushExecutor] [trace=6d5b37d0cef34aee1d31541cbb14d9f2] processPushPending(activation): claimed 1/1 candidate(s)
+[2026-07-24T18:34:26.932Z] INFO  [StorageFactory] [trace=6d5b37d0cef34aee1d31541cbb14d9f2] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:26.988Z] INFO  [StorageFactory] [trace=6d5b37d0cef34aee1d31541cbb14d9f2] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:27.180Z] INFO  [PushExecutor] [trace=6d5b37d0cef34aee1d31541cbb14d9f2] processPushPending(activation): triage — withMemory=0 noMemory=1 mergedChildren=0
+[2026-07-24T18:34:27.180Z] INFO  [PrePushWorker] [trace=6d5b37d0cef34aee1d31541cbb14d9f2] PrePushWorker(vscode-activation): drain done — attempted=0 pushed=0 failed=0 (no candidates with memory)
+[2026-07-24T18:34:27.374Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=3, summaries=2, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-07-24T18:34:27.391Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:27.461Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:27.683Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:27.734Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:29.098Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=3, summaries=2, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-07-24T18:34:29.112Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T18:34:30.504Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=3, summaries=2, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-07-24T18:34:41.858Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-07-24T18:34:41.992Z] INFO  [SidebarWebviewProvider] pushCommits: 1 item(s), mode=single
+[2026-07-24T18:34:42.047Z] WARN  [SummaryStore] loadIndex: index.json unreadable from t (fresh repo or backend read failed)
+[2026-07-24T18:34:42.050Z] INFO  [SidebarWebviewProvider] pushMemories: 2 item(s)
+[2026-07-24T18:34:42.187Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 1 advanced
+[2026-07-24T18:34:59.181Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:59.212Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:59.300Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:59.333Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:59.353Z] INFO  [BackfillEngine] Back-fill start: cwd=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder candidates=1 dryRun=true minTier=low
+[2026-07-24T18:34:59.353Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:34:59.381Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:34:59.398Z] INFO  [BackfillEngine] Back-fill: 1/1 commits lack a summary
+[2026-07-24T18:34:59.416Z] INFO  [RawTranscriptScanner] No Claude projects dir at /home/imtiazbd/.claude/projects: ENOENT: no such file or directory, scandir '/home/imtiazbd/.claude/projects'
+[2026-07-24T18:34:59.452Z] INFO  [CommitTargetIndex] Target index: 3 commits, 35 files
+[2026-07-24T18:34:59.452Z] INFO  [BackfillEngine] Back-fill indexes: 0 transcript session(s), 3 target commit(s), worktree roots=["/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder"]
+[2026-07-24T18:34:59.534Z] INFO  [CommitAttributor] Attribution: 0 attributed, 1 skipped (of 1 emitted)
+[2026-07-24T18:34:59.538Z] INFO  [BackfillEngine] Back-fill complete: generated=0 skipped=0 errors=0 (of 1 candidates)
+[2026-07-24T18:35:09.854Z] INFO  [BackfillEngine] Back-fill start: cwd=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder candidates=1 dryRun=false minTier=low
+[2026-07-24T18:35:09.859Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:35:09.903Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:35:09.928Z] INFO  [BackfillEngine] Back-fill: 1/1 commits lack a summary
+[2026-07-24T18:35:09.994Z] INFO  [RawTranscriptScanner] No Claude projects dir at /home/imtiazbd/.claude/projects: ENOENT: no such file or directory, scandir '/home/imtiazbd/.claude/projects'
+[2026-07-24T18:35:10.071Z] INFO  [CommitTargetIndex] Target index: 3 commits, 35 files
+[2026-07-24T18:35:10.071Z] INFO  [BackfillEngine] Back-fill indexes: 0 transcript session(s), 3 target commit(s), worktree roots=["/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder"]
+[2026-07-24T18:35:10.141Z] INFO  [CommitAttributor] Attribution: 0 attributed, 1 skipped (of 1 emitted)
+[2026-07-24T18:35:10.161Z] INFO  [GitOps] Commit a18c68b5: Initial commit from Create Next App
+[2026-07-24T18:35:10.184Z] WARN  [GitOps] Diff failed, trying diff of HEAD against empty tree
+[2026-07-24T18:35:10.251Z] WARN  [GitOps] Diff exceeds 150000-char budget (254112 chars) — prepending --stat file list and truncating body
+[2026-07-24T18:35:10.297Z] INFO  [Summarizer] Generating summary for commit a18c68b5
+[2026-07-24T18:35:10.297Z] INFO  [Summarizer] Context: transcript=0, files=0, lines=0+0
+[2026-07-24T18:35:10.297Z] INFO  [LlmClient] LLM call: action=summarize source=jolli-proxy
+[2026-07-24T18:35:10.300Z] INFO  [LlmClient] Proxy LLM call: action=summarize url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:15.739Z] INFO  [LlmClient] Proxy LLM response: action=summarize latency=5438ms
+[2026-07-24T18:35:15.740Z] INFO  [Summarizer] No ===TOPIC=== sections in LLM response -- returning empty topics
+[2026-07-24T18:35:15.740Z] INFO  [Summarizer] Summary parsed: 0 topic(s), response length: 13 chars
+[2026-07-24T18:35:16.277Z] INFO  [GitOps] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-07-24T18:35:16.288Z] INFO  [MetadataManager] Branch mapping created: backfilled → backfilled
+[2026-07-24T18:35:16.295Z] INFO  [MetadataManager] Manifest updated: backfilled/initial-commit-from-create-next-app-a18c68b5.md (commit)
+[2026-07-24T18:35:16.295Z] INFO  [FolderStorage] Markdown generated: backfilled/initial-commit-from-create-next-app-a18c68b5.md
+[2026-07-24T18:35:16.297Z] INFO  [FolderStorage] Wrote 3 files, deleted 0 (Add summary for a18c68b5: Initial commit from Create Next App)
+[2026-07-24T18:35:16.298Z] INFO  [SummaryStore] Summary stored successfully for commit a18c68b5
+[2026-07-24T18:35:16.311Z] INFO  [BackfillEngine] Back-fill generated a18c68b5 via diff-only (0 topics)
+[2026-07-24T18:35:16.312Z] INFO  [BackfillEngine] Back-fill batch done — triggering one repo-wide wiki/graph ingest
+[2026-07-24T18:35:16.355Z] INFO  [SessionTracker] Enqueued queue operation: type=ingest tag=ingest file=1784918116318-00000001-fc02a3ad-ingest.json
+[2026-07-24T18:35:16.368Z] INFO  [QueueWorker] Launching background worker
+[2026-07-24T18:35:16.407Z] INFO  [QueueWorker] Background worker spawned (PID: 44515)
+[2026-07-24T18:35:16.407Z] INFO  [BackfillEngine] Back-fill complete: generated=1 skipped=0 errors=0 (of 1 candidates)
+[2026-07-24T18:35:16.465Z] WARN  [SummaryStore] loadIndex: index.json unreadable from t (fresh repo or backend read failed)
+[2026-07-24T18:35:16.469Z] INFO  [SidebarWebviewProvider] pushMemories: 3 item(s)
+[2026-07-24T18:35:16.891Z] INFO  [QueueWorker] [trace=27c2d499658b4aaf8361ac7abadd6631] === Queue worker started === node=24.18.0 kind=vscode-plugin source=vscode pkgVer=0.99.9 cliVer=0.99.9 dist=/home/imtiazbd/.vscode/extensions/jolli.jollimemory-vscode-0.99.9/dist
+[2026-07-24T18:35:16.896Z] INFO  [StorageFactory] [trace=27c2d499658b4aaf8361ac7abadd6631] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:35:16.915Z] INFO  [StorageFactory] [trace=27c2d499658b4aaf8361ac7abadd6631] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:35:16.924Z] INFO  [QueueWorker] [trace=27c2d499658b4aaf8361ac7abadd6631] === Queue worker finished ===
+[2026-07-24T18:35:16.928Z] INFO  [QueueWorker] [trace=27c2d499658b4aaf8361ac7abadd6631] Processing queue entry: type=ingest triggeredBy=manual
+[2026-07-24T18:35:16.973Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] LLM call: action=route source=jolli-proxy
+[2026-07-24T18:35:16.974Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM call: action=route url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:20.931Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM response: action=route latency=3952ms
+[2026-07-24T18:35:20.934Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] LLM call: action=reconcile source=jolli-proxy
+[2026-07-24T18:35:20.934Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM call: action=reconcile url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:28.747Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM response: action=reconcile latency=7813ms
+[2026-07-24T18:35:29.081Z] INFO  [GitOps] [trace=27c2d499658b4aaf8361ac7abadd6631] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T18:35:29.082Z] INFO  [FolderStorage] [trace=27c2d499658b4aaf8361ac7abadd6631] Wrote 1 files, deleted 0 (Update topic page nextjs-project-scaffold)
+[2026-07-24T18:35:29.290Z] INFO  [GitOps] [trace=27c2d499658b4aaf8361ac7abadd6631] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T18:35:29.292Z] INFO  [FolderStorage] [trace=27c2d499658b4aaf8361ac7abadd6631] Wrote 1 files, deleted 0 (Update topic KB index (3 topics))
+[2026-07-24T18:35:29.480Z] INFO  [GitOps] [trace=27c2d499658b4aaf8361ac7abadd6631] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-07-24T18:35:29.481Z] INFO  [FolderStorage] [trace=27c2d499658b4aaf8361ac7abadd6631] Wrote 1 files, deleted 0 (Update topic KB processed-source set)
+[2026-07-24T18:35:29.498Z] INFO  [QueueWorker] [trace=27c2d499658b4aaf8361ac7abadd6631] Ingest drained: 1 batches, 1 sources (manual)
+[2026-07-24T18:35:29.572Z] INFO  [MetadataManager] [trace=27c2d499658b4aaf8361ac7abadd6631] Manifest unregistered 3 entries of type=wiki
+[2026-07-24T18:35:29.575Z] INFO  [MetadataManager] [trace=27c2d499658b4aaf8361ac7abadd6631] Manifest updated: _wiki/topic--jolli-memory-integration.md (wiki)
+[2026-07-24T18:35:29.576Z] INFO  [MetadataManager] [trace=27c2d499658b4aaf8361ac7abadd6631] Manifest updated: _wiki/topic--ui-component-library-setup.md (wiki)
+[2026-07-24T18:35:29.577Z] INFO  [MetadataManager] [trace=27c2d499658b4aaf8361ac7abadd6631] Manifest updated: _wiki/topic--nextjs-project-scaffold.md (wiki)
+[2026-07-24T18:35:29.578Z] INFO  [MetadataManager] [trace=27c2d499658b4aaf8361ac7abadd6631] Manifest updated: _wiki/_index.md (wiki)
+[2026-07-24T18:35:29.578Z] INFO  [FolderStorage] [trace=27c2d499658b4aaf8361ac7abadd6631] Topic-KB wiki regenerated: 3 topics under /home/imtiazbd/Documents/jolli/ai-shopify-templete-builder-2/_wiki
+[2026-07-24T18:35:29.585Z] INFO  [GraphBuilder] [trace=27c2d499658b4aaf8361ac7abadd6631] Building knowledge graph for /home/imtiazbd/Documents/jolli/ai-shopify-templete-builder-2: 3 topic(s) (full)
+[2026-07-24T18:35:29.586Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] LLM call: action=graph-categories source=jolli-proxy
+[2026-07-24T18:35:29.586Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM call: action=graph-categories url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:41.011Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM response: action=graph-categories latency=11425ms
+[2026-07-24T18:35:41.013Z] INFO  [GraphDistiller] [trace=27c2d499658b4aaf8361ac7abadd6631] graph phase 1/3 categories: 5 categories over 3 topic(s) (11427ms)
+[2026-07-24T18:35:41.013Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] LLM call: action=graph-units source=jolli-proxy
+[2026-07-24T18:35:41.013Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM call: action=graph-units url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:41.018Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] LLM call: action=graph-units source=jolli-proxy
+[2026-07-24T18:35:41.018Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM call: action=graph-units url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:41.022Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] LLM call: action=graph-units source=jolli-proxy
+[2026-07-24T18:35:41.022Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM call: action=graph-units url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:41.662Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:35:46.158Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM response: action=graph-units latency=5136ms
+[2026-07-24T18:35:48.922Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM response: action=graph-units latency=7902ms
+[2026-07-24T18:35:49.190Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM response: action=graph-units latency=8175ms
+[2026-07-24T18:35:49.190Z] INFO  [GraphDistiller] [trace=27c2d499658b4aaf8361ac7abadd6631] graph phase 2/3 units: 14 unit(s) from 3 topic(s) (8178ms)
+[2026-07-24T18:35:49.199Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] LLM call: action=graph-edges source=jolli-proxy
+[2026-07-24T18:35:49.199Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM call: action=graph-edges url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:49.200Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] LLM call: action=graph-edges source=jolli-proxy
+[2026-07-24T18:35:49.200Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM call: action=graph-edges url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:49.207Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] LLM call: action=graph-edges source=jolli-proxy
+[2026-07-24T18:35:49.208Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM call: action=graph-edges url=https://jolli.ai/api/push/llm/complete
+[2026-07-24T18:35:52.712Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM response: action=graph-edges latency=3502ms
+[2026-07-24T18:35:55.651Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM response: action=graph-edges latency=6450ms
+[2026-07-24T18:36:11.881Z] INFO  [LlmClient] [trace=27c2d499658b4aaf8361ac7abadd6631] Proxy LLM response: action=graph-edges latency=22680ms
+[2026-07-24T18:36:11.882Z] INFO  [GraphDistiller] [trace=27c2d499658b4aaf8361ac7abadd6631] graph phase 3/3 edges: 9 edge(s) over 14 unit(s) in 5 categories (22691ms)
+[2026-07-24T18:36:11.903Z] INFO  [GraphBuilder] [trace=27c2d499658b4aaf8361ac7abadd6631] Knowledge graph built (full): 3 categories, 3 topics, 14 units, 9 edges in 42320ms -> /home/imtiazbd/Documents/jolli/ai-shopify-templete-builder-2/.jolli/graph/graph.json
+[2026-07-24T18:36:41.528Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:37:41.519Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:38:41.526Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:39:41.554Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:40:41.548Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:41:41.569Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:42:41.622Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:43:41.529Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:44:41.597Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:45:41.524Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:46:41.610Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:47:41.579Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:47:51.896Z] INFO  [SkillAutoRefresh] [trace=9cead9068d02d32f1f9ac11ae5a1fd6e] Refreshed Jolli skills at /run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder for version 0.99.9
+[2026-07-24T18:47:51.900Z] INFO  [StorageFactory] [trace=9cead9068d02d32f1f9ac11ae5a1fd6e] StorageFactory.create: storageMode=dual-write, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/ai-shopify-templete-builder
+[2026-07-24T18:47:51.912Z] INFO  [StorageFactory] [trace=9cead9068d02d32f1f9ac11ae5a1fd6e] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-24T18:48:41.616Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:49:41.631Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:50:41.593Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:51:41.559Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:52:41.578Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:53:41.582Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:54:41.557Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:55:41.553Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:56:41.564Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:57:41.598Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:58:41.640Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T18:59:41.589Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:00:41.597Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:01:41.574Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:02:41.598Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:03:41.602Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:04:41.614Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:05:41.600Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:06:41.586Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:07:41.663Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:08:41.575Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:09:41.584Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:10:41.597Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:11:41.584Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:12:41.629Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:13:41.633Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:14:41.671Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:15:41.695Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:16:41.612Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:17:41.652Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:18:41.616Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:19:41.639Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:20:41.619Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:21:41.651Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:22:41.609Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:23:41.625Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:24:41.620Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:25:41.650Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:26:41.656Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:27:41.621Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:28:41.651Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:29:41.636Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:30:41.636Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:31:41.666Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:32:41.648Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:33:41.678Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:34:41.645Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:35:41.637Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:36:41.679Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:37:41.680Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:38:41.655Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:39:41.698Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:40:41.696Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:41:41.647Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:42:41.700Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:43:41.711Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:44:41.706Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:45:41.642Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:46:41.725Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:47:41.698Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:48:41.727Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:49:41.733Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:50:41.733Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:51:41.663Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:52:41.708Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:53:41.668Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:54:41.675Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:55:41.715Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:56:41.666Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:57:41.665Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:58:41.675Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T19:59:41.684Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:00:41.759Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:01:41.752Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:02:41.692Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:03:41.685Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:04:41.690Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:05:41.746Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:06:41.742Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:07:41.698Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:08:41.750Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:09:41.750Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:10:41.767Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:11:41.769Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:12:41.758Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:13:41.764Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:14:41.767Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:15:41.770Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:16:41.765Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:17:41.771Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:18:41.776Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:19:41.772Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:20:41.785Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:21:41.783Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:22:41.713Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:23:41.726Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:24:41.842Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:25:41.817Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:26:41.779Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:27:41.840Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:28:41.763Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:29:41.796Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:30:41.852Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:31:41.793Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:32:41.738Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:33:41.793Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:34:41.786Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:35:41.816Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:36:41.879Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:37:41.864Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:38:41.816Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:39:41.814Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:40:41.830Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:41:41.905Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:42:41.818Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:43:41.820Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:44:41.819Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:45:41.886Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:46:41.820Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:47:41.821Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:48:41.887Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:49:41.817Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:50:41.810Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:51:41.866Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:52:41.814Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:53:41.860Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:54:41.849Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:55:41.893Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:56:41.799Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:57:41.889Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:58:41.814Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:59:33.573Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T20:59:33.577Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-07-24T20:59:33.578Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-07-24T20:59:33.578Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-07-24T20:59:33.997Z] INFO  [SidebarWebviewProvider] pushCommits: 0 item(s), mode=empty
+[2026-07-24T20:59:35.674Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=3, summaries=3, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-07-24T20:59:41.892Z] INFO  [CodexDiscovery] Codex discovery pass: 1 session(s) scanned, 0 advanced
+[2026-07-24T20:59:55.152Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-24T20:59:55.155Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-07-24T20:59:55.156Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-07-24T20:59:55.156Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-07-24T20:59:55.564Z] INFO  [SidebarWebviewProvider] pushCommits: 0 item(s), mode=empty
+[2026-07-24T20:59:56.635Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=3, summaries=3, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
